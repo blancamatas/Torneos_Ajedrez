@@ -1,0 +1,19 @@
+Name                                           Stmts   Miss  Cover   Missing
+----------------------------------------------------------------------------
+chess_models/__init__.py                           0      0   100%
+chess_models/admin.py                             45     22    51%   1, 11, 20-21, 62, 72-74, 83-85, 96-100, 104, 113-119, 122-124
+chess_models/apps.py                               4      0   100%
+chess_models/management/commands/populate.py      95      6    94%   100-101, 157, 160-163
+chess_models/migrations/0001_initial.py            8      0   100%
+chess_models/migrations/__init__.py                0      0   100%
+chess_models/models/__init__.py                    7      0   100%
+chess_models/models/constants.py                  41      0   100%
+chess_models/models/game.py                      121     44    64%   70, 93-96, 101, 105, 110, 112, 116, 129, 139-150, 155-160, 180-184, 194, 203-205, 230-261
+chess_models/models/other_models.py                8      0   100%
+chess_models/models/player.py                     66      4    94%   85, 91-92, 125
+chess_models/models/round.py                      11      1    91%   16
+chess_models/models/tournament.py                164     47    71%   72-108, 134, 176, 181-186, 193, 197-201, 203, 207-208, 214-215, 219, 231, 238, 242, 257, 259, 269-272, 290-295, 299, 324
+chess_models/models/utils.py                       0      0   100%
+chess_models/views.py                              6      0   100%
+----------------------------------------------------------------------------
+TOTAL                                            576    124    78%
